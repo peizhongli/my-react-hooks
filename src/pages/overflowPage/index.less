@@ -1,0 +1,39 @@
+.overflow_wrapper {
+  width: 400px;
+  align-items: center;
+  overflow: hidden;
+}
+
+.overflow_wrapper,
+.popover_content {
+  display: flex;
+  gap: 8px;
+
+  span {
+    padding: 2px 4px;
+    border-radius: 4px;
+    background-color: var(--bgColor);
+    color: var(--textColor);
+    font-family: PingFangSC-Regular;
+    font-weight: 400;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+
+  .no_input {
+    color: #8c8c8c;
+    background-color: transparent;
+  }
+}
+
+.over_btn {
+  font-size: 12px;
+  color: var(--textColor);
+  cursor: pointer;
+}
+
+.popover_content {
+  flex-direction: column;
+  max-height: 500px;
+  overflow-y: auto;
+}

@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+/* 全局滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* 滚动条轨道 */
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 4px;
+}
+
+/* 滚动条滑块 */
+::-webkit-scrollbar-thumb {
+  background: #4a4a6a;
+  border-radius: 4px;
+}
+
+/* 滚动条滑块悬停效果 */
+::-webkit-scrollbar-thumb:hover {
+  background: #6a6a8a;
+}
+
+/* 滚动条滑块激活效果 */
+::-webkit-scrollbar-thumb:active {
+  background: #8a8aaa;
+}
+
+/* 滚动条角落 */
+::-webkit-scrollbar-corner {
+  background: #1a1a2e;
+}
+
+/* 水平滚动条滑块 */
+::-webkit-scrollbar-thumb:horizontal {
+  background: #4a4a6a;
+  border-radius: 4px;
+}
+
+/* 水平滚动条滑块悬停 */
+::-webkit-scrollbar-thumb:horizontal:hover {
+  background: #6a6a8a;
+}
+
+/* Firefox 浏览器滚动条样式 */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #4a4a6a;
+}
+
+/* 文本域滚动条 */
+textarea::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+/* 选择框下拉滚动条 */
+select::-webkit-scrollbar {
+  width: 6px;
+}
+
+/* 模态框/弹窗内容滚动条 */
+.modal-content::-webkit-scrollbar,
+.dialog-content::-webkit-scrollbar,
+.popup-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+/* 侧边栏滚动条 */
+.sidebar::-webkit-scrollbar,
+.aside::-webkit-scrollbar,
+.nav-menu::-webkit-scrollbar {
+  width: 4px;
+}
+
+/* 代码块滚动条 */
+pre::-webkit-scrollbar,
+code::-webkit-scrollbar {
+  height: 6px;
+  background: #0d0d1a;
+}
+
+pre::-webkit-scrollbar-thumb,
+code::-webkit-scrollbar-thumb {
+  background: #3a3a5a;
+  border-radius: 3px;
+}
+
+/* 打印样式 - 隐藏滚动条 */
+@media print {
+  *::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  * {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+  }
+}
+
+/* 高对比度模式滚动条 */
+@media (prefers-contrast: high) {
+  ::-webkit-scrollbar-thumb {
+    background: #000;
+    border: 1px solid #fff;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #fff;
+    border: 1px solid #000;
+  }
+}
+
+/* 减少动画模式 - 简化滚动条过渡 */
+@media (prefers-reduced-motion: reduce) {
+  ::-webkit-scrollbar-thumb {
+    transition: none;
+  }
+}
+
+/* 触摸屏设备 - 更宽的滚动条便于触摸 */
+@media (pointer: coarse) {
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
