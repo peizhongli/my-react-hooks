@@ -5,5 +5,6 @@
 - useOverflowList
 - useLocalStorage
 - useDownload
+- useTimer
 
 ...待续
